@@ -20,7 +20,7 @@ if /i "%choice%"=="Y" (
 )
 
 echo.
-echo Running index.js...
+echo Running Amazon scraping tool...
 node index.js
 
 echo.
